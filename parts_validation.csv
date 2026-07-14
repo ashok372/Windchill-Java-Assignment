@@ -1,0 +1,6 @@
+PartNumber,PartName,Revision,State
+P001,Bracket,A,RELEASED
+,Shaft,B,INWORK
+P003,,AA,UNDER_REVIEW
+P004,Bolt,C,INVALID
+P005,Nut,D,OBSOLETE
